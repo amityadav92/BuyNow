@@ -1,16 +1,109 @@
-# React + Vite
+# 🛍️ BuyNow – E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BuyNow is a modern and responsive frontend e-commerce website developed using **React.js**. It provides a user-friendly shopping interface with a clean design and smooth navigation, making online shopping simple and convenient.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 **Live Website:** https://buy-now-puce.vercel.app/
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+💻 **Source Code:** https://github.com/amityadav92/BuyNow
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern and attractive user interface.
+- Responsive frontend design.
+- Easy and smooth navigation.
+- Interactive shopping experience.
+- Organized product browsing interface.
+- Reusable React components.
+- Fast and optimized performance.
+- User-friendly layout.
+
+## 🛠️ Technologies Used
+
+- **React.js** – Frontend development.
+- **JavaScript** – Programming language.
+- **Vite** – Development and build tool.
+- **Vercel** – Deployment platform.
+- **Git & GitHub** – Version control and source code management.
+
+## 📁 Project Structure
+
+```text
+BuyNow/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+*Note: Project structure is illustrative; actual folders may differ.*
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/amityadav92/BuyNow.git
+```
+
+### 2. Navigate to Project Directory
+
+```bash
+cd BuyNow
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the website.
+
+### 5. Build for Production
+
+```bash
+npm run build
+```
+
+## 🚀 Deployment
+
+The BuyNow frontend website is deployed using **Vercel**.
+
+**Live Website:** https://buy-now-puce.vercel.app/
+
+## 👨‍💻 Developer
+
+**Amit Yadav**
+
+- GitHub: https://github.com/amityadav92
+- Project Repository: https://github.com/amityadav92/BuyNow
+
+## ⭐ Support
+
+If you like this project, don't forget to give the repository a star ⭐ on GitHub.
+
+---
+
+**Made with ❤️ using React.js**
