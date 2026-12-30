@@ -1,0 +1,137 @@
+/* Category Bar */
+
+.category-bar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  position: relative;
+  z-index: 100;
+}
+
+/* Category Container */
+
+.category-container {
+  width: 100%;
+  min-height: 58px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* Category Items */
+
+.category-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 17px 10px;
+  color: #444444;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  position: relative;
+  transition: 0.3s;
+}
+
+.category-item svg {
+  color: #333333;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+
+.category-item:hover {
+  color: #ff6b00;
+}
+
+.category-item:hover svg {
+  color: #ff6b00;
+  transform: translateY(-2px);
+}
+
+/* Bottom Hover Line */
+
+.category-item::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: #ff6b00;
+  border-radius: 5px 5px 0 0;
+  transform: translateX(-50%);
+  transition: width 0.3s;
+}
+
+.category-item:hover::after {
+  width: 70%;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1024px) {
+  .category-container {
+    padding: 0 3%;
+    gap: 8px;
+  }
+
+  .category-item {
+    gap: 6px;
+    font-size: 12px;
+    padding: 16px 5px;
+  }
+
+  .category-item svg {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .category-container {
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 0 15px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .category-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .category-item {
+    padding: 15px 8px;
+    font-size: 12px;
+  }
+
+  .category-item::after {
+    display: none;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .category-container {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .category-item {
+    padding: 14px 7px;
+    font-size: 11px;
+  }
+
+  .category-item svg {
+    width: 16px;
+    height: 16px;
+  }
+}

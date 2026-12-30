@@ -1,0 +1,76 @@
+.not-found-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #fff4eb;
+}
+
+.not-found-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 55px 30px;
+  text-align: center;
+  background: #fffaf5;
+  border: 1px solid #f5dfcd;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(100, 55, 20, 0.08);
+}
+
+.not-found-card > svg {
+  color: #e87524;
+  margin-bottom: 15px;
+}
+
+.not-found-card h1 {
+  font-size: 85px;
+  font-weight: 800;
+  color: #e87524;
+  margin-bottom: 5px;
+}
+
+.not-found-card h2 {
+  font-size: 27px;
+  color: #29201a;
+  margin-bottom: 12px;
+}
+
+.not-found-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #76675c;
+  margin-bottom: 28px;
+}
+
+.not-found-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 24px;
+  background: #e87524;
+  color: white;
+  border-radius: 9px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.not-found-btn:hover {
+  background: #c95b16;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .not-found-card {
+    padding: 40px 20px;
+  }
+
+  .not-found-card h1 {
+    font-size: 65px;
+  }
+
+  .not-found-card h2 {
+    font-size: 23px;
+  }
+}

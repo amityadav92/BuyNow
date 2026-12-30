@@ -1,0 +1,425 @@
+/* Home Page */
+
+.home-page {
+  width: 100%;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* Hero Section */
+
+.home-hero {
+  min-height: 430px;
+  padding: 45px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: #fff5ed;
+}
+
+.home-hero-content {
+  flex: 1;
+  max-width: 480px;
+}
+
+.home-hero-content > span {
+  color: #ff6b00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.home-hero-content h1 {
+  color: #171717;
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.1;
+  margin: 18px 0;
+  font-weight: 800;
+}
+
+.home-hero-content p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.home-hero-btn,
+.promo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  background: #ff6b00;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.home-hero-btn:hover,
+.promo-btn:hover {
+  background: #e65f00;
+  transform: translateY(-2px);
+}
+
+.home-hero-image {
+  flex: 1;
+  max-width: 550px;
+  height: 330px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.home-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Service Section */
+
+.service-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 35px 7%;
+  border-bottom: 1px solid #eee;
+}
+
+.service-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.service-card svg {
+  color: #ff6b00;
+  flex-shrink: 0;
+}
+
+.service-card h4 {
+  font-size: 14px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.service-card p {
+  color: #888;
+  font-size: 12px;
+}
+
+/* Product Sections */
+
+.home-product-section,
+.deals-section {
+  padding: 55px 7%;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.section-heading > div > span {
+  color: #ff6b00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #171717;
+  font-size: 28px;
+  margin-top: 8px;
+}
+
+.section-heading a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #ff6b00;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Deals Section */
+
+.deals-section {
+  background: #fff8f2;
+}
+
+.deals-section .section-heading h2 svg {
+  color: #ff6b00;
+}
+
+/* Promotional Banner */
+
+.promo-section {
+  margin: 20px 7%;
+  padding: 40px 5%;
+  min-height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  background: #171717;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.promo-content {
+  flex: 1;
+}
+
+.promo-content > span {
+  color: #ff8a36;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.promo-content h2 {
+  color: #fff;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.promo-content p {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+  max-width: 400px;
+}
+
+.promo-image {
+  flex: 1;
+  max-width: 450px;
+  height: 240px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Newsletter */
+
+.newsletter-section {
+  margin-top: 30px;
+  padding: 65px 7%;
+  background: #fff5ed;
+  text-align: center;
+}
+
+.newsletter-content {
+  max-width: 600px;
+  margin: auto;
+}
+
+.newsletter-content > span {
+  color: #ff6b00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.newsletter-content h2 {
+  color: #171717;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.newsletter-content p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 480px;
+  margin: 25px auto 0;
+  height: 48px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 15px;
+  border: 1px solid #ddd;
+  border-right: none;
+  outline: none;
+  border-radius: 5px 0 0 5px;
+  font-size: 13px;
+}
+
+.newsletter-form input:focus {
+  border-color: #ff6b00;
+}
+
+.newsletter-form button {
+  padding: 0 22px;
+  border: none;
+  background: #ff6b00;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+}
+
+.newsletter-form button:hover {
+  background: #e65f00;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1024px) {
+  .home-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .service-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-hero {
+    padding: 40px 5%;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .home-hero {
+    flex-direction: column;
+    padding: 35px 6%;
+    gap: 25px;
+  }
+
+  .home-hero-content {
+    max-width: 100%;
+  }
+
+  .home-hero-image {
+    width: 100%;
+    max-width: 100%;
+    height: 260px;
+  }
+
+  .home-product-section,
+  .deals-section {
+    padding: 40px 5%;
+  }
+
+  .home-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .promo-section {
+    flex-direction: column;
+    margin: 15px 5%;
+    padding: 30px 6%;
+  }
+
+  .promo-image {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .service-section {
+    padding: 25px 5%;
+    gap: 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .home-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .home-hero-image {
+    height: 210px;
+  }
+
+  .home-product-section,
+  .deals-section {
+    padding: 35px 4%;
+  }
+
+  .home-product-grid {
+    gap: 10px;
+  }
+
+  .service-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 10px;
+  }
+
+  .service-card {
+    gap: 8px;
+  }
+
+  .service-card svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .service-card h4 {
+    font-size: 11px;
+  }
+
+  .service-card p {
+    font-size: 10px;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+  }
+
+  .section-heading a {
+    font-size: 11px;
+  }
+
+  .promo-content h2 {
+    font-size: 30px;
+  }
+
+  .newsletter-content h2 {
+    font-size: 24px;
+  }
+
+  .newsletter-form button {
+    padding: 0 12px;
+    font-size: 12px;
+  }
+}
